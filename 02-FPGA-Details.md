@@ -39,5 +39,5 @@
 Все устройства на отладочной плате подключены к конкретным выводам ПЛИС, информация о задействованных линиях ввода/вывода приведена в файле ax309_full_pin_map.ucf. Графическое представление информации о подключенных к выводам устройствах приведено на рисунке выше.
 
 <div align="center">
-![Привязка ресурсов платы к выводам ПЛИС](https://github.com/kdg-auts/ALINX-AX309/blob/master/docs/FPGA_pinout_resorces.png)
+<img src="https://github.com/kdg-auts/ALINX-AX309/blob/master/docs/FPGA_pinout_resorces.png" alt="Привязка ресурсов платы к выводам ПЛИС" />
 </div>
