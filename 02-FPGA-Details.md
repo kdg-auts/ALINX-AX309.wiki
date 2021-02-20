@@ -61,5 +61,5 @@
 6) программируемая задержка изменения уровня сигнала (IODELAY)
 
 <div align="center">
-<img src="https://github.com/kdg-auts/ALINX-AX309/blob/master/docs/wiki/pinout_iobank_ftg256.png" width="500" />
+<img src="https://github.com/kdg-auts/ALINX-AX309/blob/master/docs/wiki/pinout_iobank_ftg256.png" width="700" />
 </div>
