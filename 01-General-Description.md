@@ -2,7 +2,8 @@
 ## Общее техническое описание
 **AX309** – обучающий отладочный комплекс на базе ПЛИС FPGA Spartan-6 фирмы Xilinx. Помимо микросхемы ПЛИС на плате размещен набор устройств, средств обеспечения различных интерфейсов, с которыми может непосредственно работать ПЛИС.  
 
-![AX309 Board Layout](https://github.com/kdg-auts/ALINX-AX309/blob/master/docs/wiki/AX309_board_layout.png)
+![AX309 Board Layout](https://github.com/kdg-auts/ALINX-AX309/blob/master/docs/wiki/ax309_board_layout.png)
+
 
 1) **микросхема FPGA семейства Spartan-6 фирмы Xilinx**, модель XC6SLX9, в корпусе FT(G)256 **(20)** размером 17×17 мм с 256 выводами
 2) **Инфраструктура для обслуживания работы ПЛИС:**
