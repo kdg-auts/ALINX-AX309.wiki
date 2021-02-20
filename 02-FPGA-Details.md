@@ -17,6 +17,7 @@
 | Пользовательских линий ввода/вывода | 186 |
 | Характеристики корпуса микросхемы| корпус FT(G)256, 17×17 мм, 256 выводов, шаг между контактами 1.0 мм |
 
+Общее схематическое расположение основных составных элементов ПЛИС XC6SLX9 на кристалле приведено на рисунке:
 <div align="center">
 <img src="https://github.com/kdg-auts/ALINX-AX309/blob/master/docs/xc6slx9_floorplan_view.png" width="500" />
 </div>
@@ -60,5 +61,5 @@
 6) программируемая задержка изменения уровня сигнала (IODELAY)
 
 <div align="center">
-<img src="https://github.com/kdg-auts/ALINX-AX309/blob/master/docs/datasheet_fpga_pinout_ftg256.png" width="700" />
+<img src="https://github.com/kdg-auts/ALINX-AX309/blob/master/docs/datasheet_fpga_pinout_ftg256.png" width="500" />
 </div>
