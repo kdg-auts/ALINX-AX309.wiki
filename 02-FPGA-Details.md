@@ -18,7 +18,7 @@
 | Характеристики корпуса микросхемы| корпус FT(G)256, 17×17 мм, 256 выводов, шаг между контактами 1.0 мм |
 
 <div align="center">
-<img src="https://github.com/kdg-auts/ALINX-AX309/blob/master/docs/xc6slx9_floorplan_view.png" width="300" />
+<img src="https://github.com/kdg-auts/ALINX-AX309/blob/master/docs/xc6slx9_floorplan_view.png" />
 </div>
 
 Основными используемыми ресурсами при синтезе и реализации являются [[2]](https://slideplayer.com/slide/3380815/ "Basic FPGA Architectures. XUP Slides"), [[3]](https://slideplayer.com/slide/2338649/ "Basic FPGA Architecture (Spartan-6)"):
