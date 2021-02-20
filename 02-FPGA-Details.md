@@ -31,14 +31,14 @@
 **Конфигурируемый логический блок**, КЛБ (_Configurable Logic Block_, CLB) — базовый программируемый элемент в ПЛИС фирмы Xilinx, который используется для реализации логических зависимостей спроектированного решения. КЛБ также может использоваться для подсчета затрат на реализацию логики и памяти реализуемой разработчиком системы [[4]](https://www.xilinx.com/support/documentation/user_guides/ug384.pdf "Spartan-6 FPGA CLB User Guide"). Микросхема XC6SLX9 содержит 715 КЛБ. Однако КЛБ не является минимальной дискретной единицей, выделяемой для реализации схем логики или памяти. Каждый КЛБ содержит в себе два конфигурируемых фрагмента (slice) различных типов, расположенных рядом друг с другом и подключенных к общей коммутационной матрице (Switch Matrix):
 
 <div align="center">
-<img src="https://github.com/kdg-auts/ALINX-AX309/blob/master/docs/wiki/CLB_grid.png" width="300" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://github.com/kdg-auts/ALINX-AX309/blob/master/docs/wiki/CLB_single.png" width="300" />
+<img src="https://github.com/kdg-auts/ALINX-AX309/blob/master/docs/wiki/clb_grid.png" width="300" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://github.com/kdg-auts/ALINX-AX309/blob/master/docs/wiki/clb_single.png" width="300" />
 </div>
 
 В архитектуре семейства Spartan-6 существует три типа конфигурируемых фрагментов (КФ):
 
 <div align="center">
-<img src="https://github.com/kdg-auts/ALINX-AX309/blob/master/docs/wiki/CLB_types.png" width="700" />
+<img src="https://github.com/kdg-auts/ALINX-AX309/blob/master/docs/wiki/clb_types.png" width="700" />
 </div>
 
 1) **SliceX**, является простейшим вариантом исполнения КФ: содержит четыре 6-входовых поисковых таблицы (Look-Up Tables, LUT6) и 8 однобитовых настраиваемых ячейки памяти (Slice Registers или Flip-Flops); этот тип КФ содержится в каждом КЛБ и в общем составляет половину (50%) всех КФ микросхемы ПЛИС
